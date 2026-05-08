@@ -1,0 +1,67 @@
+{
+  "expo": {
+    "name": "CrypKey",
+    "slug": "password-manager",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/password-manager-icon.png",
+    "scheme": "passwordmanager",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSFaceIDUsageDescription": "We use Face ID to secure your passwords"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/images/password-manager-icon.png",
+        "backgroundImage": "./assets/images/password-manager-icon.png",
+        "monochromeImage": "./assets/images/password-manager-icon.png"
+      },
+      "edgeToEdgeEnabled": true,
+      "softwareKeyboardLayoutMode": "pan",
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "USE_BIOMETRIC",
+        "USE_FINGERPRINT",
+        "USE_BIOMETRIC",
+        "USE_FINGERPRINT"
+      ],
+      "package": "com.varun09.passwordmanager"
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/password-manager-icon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/password-manager-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff",
+          "dark": {
+            "backgroundColor": "#000000"
+          }
+        }
+      ],
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "c02c698b-478c-41b9-b0fd-61336db9b912"
+      }
+    },
+    "owner": "varun09"
+  }
+}
