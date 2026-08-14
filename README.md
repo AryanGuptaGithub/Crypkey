@@ -1785,4 +1785,4 @@ This project uses a proprietary device-bound licensing system. Each installation
 
 **End of Documentation**
 
-Built with ❤️ by **github.com/VarunSingh19**
+Built with ❤️ by **github.com/AryanGuptaGithub**
